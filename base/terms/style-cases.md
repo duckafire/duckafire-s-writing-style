@@ -1,8 +1,8 @@
 # Style cases
 
-> Version: 1.0.1
+> Version: 1.0.2
 
-The goal of this document is to define the names and characteristics of most famous and used style cases — in programming context. they are writing styles used to name mainly identifiers.
+The goal of this document is to define the names and characteristics of most famous and used style cases — in programming context. They are writing styles used to name mainly identifiers.
 
 (It is RECOMMENDED use only ASCII alphanumeric characters or non-ASCII alphanumeric characters that have an ASCII version, like `á` and `ç`, to name identifiers.)
 
