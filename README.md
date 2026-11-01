@@ -6,7 +6,5 @@ The goal of theses documents is to record and explain the reason behind theses s
 
 > Feel free to suggest improvements and fixes.
 
-
-
 [DuckAfire]: https://duckafire.gitlab.io/pages/home
-  "DuckAfire's Nest"
+    "DuckAfire's Nest"
