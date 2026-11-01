@@ -1,8 +1,8 @@
 # Markdown
 
-> Version: 1.0.0
+> Version: 1.0.1
 
-The goal of this document is record and explain the decisions behind of the writing style of Markdown used by [DuckAfire][]; it aims:
+The goal of this document is to record and explain the decisions behind of the writing style of Markdown used by [DuckAfire][]; it aims:
 
 *   ensuring that the message stored in the document can be easily read by humans from the reading of document's source code in plan text — so that reading and understanding can be possible even if rendering is not —;
 
