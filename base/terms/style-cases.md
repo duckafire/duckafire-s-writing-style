@@ -1,5 +1,7 @@
 # Style cases
 
+> Version: 1.0.0
+
 The goal of this document is to define the names and characteristics of most famous and used style cases — in programming context. they are writing styles used to name mainly identifiers.
 
 (It is RECOMMENDED use only ASCII characters, or non-ASCII characters that have an *ASCII version*, to name identifiers.)
